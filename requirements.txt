@@ -1,0 +1,11 @@
+crewai
+crewai-tools
+streamlit
+fastapi
+uvicorn
+openai
+python-dotenv
+pandas
+openpyxl
+faiss-cpu
+pydantic

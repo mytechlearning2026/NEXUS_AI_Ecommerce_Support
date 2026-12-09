@@ -179,3 +179,47 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Log files
+logs/
+*.log
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+venv/
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+logs/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+@"
+
+# Local backup and runtime data
+frontend/backend_connection copy.py
+frontend/backend_connection copy2.py
+frontend/backend_connectiongmail.py
+memory/customer_memory.db
+data/human_approvals.csv
+data/support_tickets.csv
+"@ | Add-Content .gitignore

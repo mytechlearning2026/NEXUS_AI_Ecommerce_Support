@@ -1,0 +1,6 @@
+order_id,customer_name,product_name,quantity,order_status
+ORD1001,Ravi,Brass Kumkum Box,10,Shipped
+ORD1002,Priya,Steel Return Gift Box,50,Processing
+ORD1003,Anitha,Wooden Jewellery Box,25,Delivered
+ORD1004,Kumar,Thamboolam Plate,30,Pending
+ORD1005,Sarah,Window Container,50,Shipped
