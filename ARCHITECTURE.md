@@ -6,6 +6,46 @@ NEXUS AI is structured as a customer-facing Streamlit application, a
 FastAPI service layer, a backend request router, and a CrewAI
 multi-agent workflow supported by specialized tools and data stores.
 
+                 CUSTOMER
+                    |
+                    v
+             STREAMLIT UI
+                    |
+                    v
+              FASTAPI API
+                    |
+                    v
+          BACKEND REQUEST ROUTER
+                    |
+          +---------+---------+
+          |                   |
+          v                   v
+    DIRECT WORKFLOWS     CREWAI WORKFLOW
+          |                   |
+          |             MANAGING AGENT
+          |                   |
+          |          +--------+--------+
+          |          |        |        |
+          |       ORDER    SUPPORT  KNOWLEDGE
+          |       AGENT     AGENT     AGENT
+          |          |        |        |
+          |       RESEARCH AGENT       |
+          |          |                 |
+          |       QA AGENT             |
+          |          |                 |
+          +----------+-----------------+
+                     |
+              TOOLS AND DATA
+                     |
+          +----------+----------+
+          |          |          |
+        EXCEL      FAISS      SQLITE
+          |
+       CSV / GMAIL / MCP
+                     |
+                     v
+              CUSTOMER RESPONSE
+
 ## 2. Request Lifecycle
 
 1.  A customer enters a question in the Streamlit interface.
