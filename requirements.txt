@@ -1,5 +1,7 @@
+
 crewai
-crewai-tools
+crewai-tools[mcp]
+mcp<2
 streamlit
 fastapi
 uvicorn
@@ -9,3 +11,7 @@ pandas
 openpyxl
 faiss-cpu
 pydantic
+requests
+langchain-community
+langchain-openai
+langchain-text-splitters
